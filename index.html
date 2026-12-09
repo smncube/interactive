@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapping Monarch Butterflies and Common Milkweed</title>
+  <meta name="description" content="An interactive atlas exploring monarch butterfly observations and common milkweed.">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f8f6f0;
+      color: #292c24;
+      font-family: Georgia, serif;
+      line-height: 1.7;
+    }
+    header, main, footer {
+      width: min(1100px, 92%);
+      margin: auto;
+    }
+    header { padding: 64px 0 32px; }
+    .eyebrow {
+      font: 12px Arial, sans-serif;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #8b472d;
+    }
+    h1 { font-size: clamp(34px, 6vw, 64px); line-height: 1.08; }
+    h2 { margin-top: 44px; }
+    .intro { max-width: 740px; font-size: 19px; }
+    .notebook {
+      width: 100%;
+      height: 1000px;
+      border: 1px solid #ded9cd;
+      border-radius: 8px;
+      background: white;
+    }
+    .note { font: 13px Arial, sans-serif; color: #666; }
+    footer { padding: 32px 0; border-top: 1px solid #ded9cd; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">Interactive scientific atlas · 2020–2025</div>
+    <h1>Mapping Monarch Butterflies and Common Milkweed</h1>
+    <p class="intro">
+      Where are monarch butterflies observed, and how do their recorded
+      distributions relate to common milkweed? Explore the maps, charts,
+      and accompanying analysis in this interactive project.
+    </p>
+  </header>
+
+  <main>
+    <h2>Explore the data</h2>
+    <p>
+      Use the interactive visualizations below to explore the observations,
+      change available filters, and examine patterns across years.
+    </p>
+
+    <iframe
+      class="notebook"
+      src="https://observablehq.com/embed/5870bea64f5cabfc?cell=*"
+      title="Interactive monarch butterfly and common milkweed notebook"
+      loading="lazy"
+      allowfullscreen>
+    </iframe>
+
+    <p class="note">
+      Interactive notebook hosted by Observable. An internet connection is
+      required.
+    </p>
+
+    <h2>About the project</h2>
+    <p>
+      This project explores recorded monarch butterfly
+      (<em>Danaus plexippus</em>) observations and common milkweed
+      (<em>Asclepias syriaca</em>) observations from 2020–2025.
+      The visualizations support exploration of their geographic
+      distributions and changes in recorded observations over time.
+    </p>
+    <p>
+      Occurrence records reflect reported observations, not a complete
+      census of either species. Spatial overlap alone does not establish
+      habitat suitability or a causal ecological relationship.
+    </p>
+  </main>
+
+  <footer>
+    <p>Data visualization · GIS · Biodiversity</p>
+  </footer>
+</body>
+</html>
